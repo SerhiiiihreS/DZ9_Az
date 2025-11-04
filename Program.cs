@@ -8,7 +8,7 @@ using Container = Microsoft.Azure.Cosmos.Container;
 
 Console.WriteLine("Hello, World!");
 
-string connectionString = "";
+string connectionString = "Server=tcp:serhiiserver12.database.windows.net,1433;Initial Catalog=MyDb13;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;Authentication=\"Active Directory Default\";";
 
 CosmosClient cosmosClient = new CosmosClient(connectionString);
 var database = (await cosmosClient.CreateDatabaseIfNotExistsAsync("BooksDB")).Database;
